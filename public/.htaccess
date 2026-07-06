@@ -1,0 +1,9 @@
+Options -Indexes
+RewriteEngine On
+
+# Ignorer les fichiers et dossiers existants (css, js, images, uploads…)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Tout rediriger vers index.php
+RewriteRule ^ index.php [L,QSA]
